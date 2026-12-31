@@ -1,7 +1,7 @@
 # Controle de Cobrança de Consórcio — Versão Web (Streamlit)
 
 **Autor:** Ângelo Luiz da Silva <angelo.luiz.silva@hotmail.com>  
-**Projeto de portfólio** — repositório público: `agnor616/controle-consorcio-web`
+**Projeto de portfólio** — repositório público: `agnor616/controle-consorcio`
 
 Sistema web para controle de cobrança de cotas de consórcio. Roda direto no **navegador** via Streamlit + Python + SQLite. Não exige RAD Studio, Delphi, Pascal compilado, nem Windows.
 
@@ -119,8 +119,8 @@ Se você pagar todas as parcelas vencidas de Bruno e Carla, ambas voltam para `E
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/agnor616/controle-consorcio-web.git
-cd controle-consorcio-web
+git clone https://github.com/agnor616/controle-consorcio.git
+cd controle-consorcio
 
 # 2. Instale as dependências
 pip install -r requirements.txt
@@ -154,7 +154,7 @@ O banco `consorcio.db` é criado automaticamente na primeira execução com a se
 ## 7. Estrutura do repositório
 
 ```
-controle-consorcio-web/
+controle-consorcio/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
