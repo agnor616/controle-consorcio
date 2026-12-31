@@ -1,0 +1,4 @@
+﻿data_referencia;cota_id;cliente;documento;telefone;grupo;numero_cota;contemplada;dias_atraso;parcelas_vencidas;total_vencido_centavos;total_vencido_reais;parcelas_em_atraso;ultima_anotacao;orientacao
+2026-12-30;12;Marcos Cenario;DOC-012;;G300;4;Sim;125;1;50000;500,00;nº 1 (venc. 27/08/2026, R$ 500,00);Parecer preliminar registrado para revisão jurídica. O sistema apenas sinaliza.;Sinalização automática - análise e decisão humanas
+2026-12-30;3;Carla Modelo;DOC-003;11 99999-0003;G100;12;Sim;90;2;170000;1700,00;"nº 1 (venc. 01/10/2026, R$ 850,00); nº 2 (venc. 31/10/2026, R$ 850,00)";"Cliente disse: ""quero negociar""; aguardar proposta;";Sinalização automática - análise e decisão humanas
+2026-12-30;10;Joao Simulacao;DOC-010;;G300;2;Sim;61;1;50000;500,00;nº 1 (venc. 30/10/2026, R$ 500,00);;Sinalização automática - análise e decisão humanas
