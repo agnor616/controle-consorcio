@@ -3,10 +3,11 @@
 Controle de Cobrança de Consórcio — Versão Web Completa (Streamlit)
 
 Protótipo demonstrativo 100% navegador. Regras de negócio idênticas ao projeto
-Delphi VCL original, sem necessidade de RAD Studio, Delphi, Pascal ou Windows.
+Delphi VCL original (protótipo não compilado), sem necessidade de RAD Studio,
+Delphi, Pascal ou Windows.
 
 Execução:
-    streamlit run web/app.py
+    streamlit run app.py
 """
 
 from __future__ import annotations
@@ -532,6 +533,7 @@ def mostrar_mensagem(texto: str, tipo: str = "sucesso"):
 
 def limpar_mensagem():
     st.session_state.mensagem = None
+    st.session_state.tipo_mensagem = "sucesso"
 
 
 # ---------------------------------------------------------------------------
