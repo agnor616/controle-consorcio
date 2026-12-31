@@ -561,6 +561,20 @@ st.sidebar.caption("O sistema apenas sinaliza; a decisão é humana.")
 conn = get_conn()
 lr, ln = obter_config(conn)
 
+# Exibe mensagem pendente (feedback de ações)
+if st.session_state.mensagem:
+    _msg = st.session_state.mensagem
+    _tipo = st.session_state.tipo_mensagem
+    if _tipo == "sucesso":
+        st.success(_msg)
+    elif _tipo == "erro":
+        st.error(_msg)
+    elif _tipo == "aviso":
+        st.warning(_msg)
+    else:
+        st.info(_msg)
+    limpar_mensagem()
+
 # ---------------------------------------------------------------------------
 # Dashboard / Tela Principal
 # ---------------------------------------------------------------------------
