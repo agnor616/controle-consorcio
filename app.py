@@ -560,7 +560,9 @@ paginas = [
     "Backup / Restauração",
 ]
 
-st.session_state.pagina = st.sidebar.radio("Navegação", paginas, index=paginas.index(st.session_state.pagina))
+# Usa key="pagina" para o Streamlit gerenciar o estado do radio nativamente.
+# Isso evita o "glitch" de precisar clicar duas vezes para trocar de página.
+st.sidebar.radio("Navegação", paginas, key="pagina")
 
 st.sidebar.divider()
 st.sidebar.caption("Regras de negócio idênticas ao Delphi VCL")
