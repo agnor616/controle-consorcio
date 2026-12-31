@@ -1,0 +1,22 @@
+# Banco SQLite local (gerado automaticamente pelo app)
+consorcio.db
+consorcio.db-journal
+consorcio.db-wal
+consorcio.db-shm
+
+# Backups
+backups/
+
+# Streamlit
+.streamlit/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
