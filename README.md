@@ -9,15 +9,15 @@ Sistema web para controle de cobrança de cotas de consórcio. Roda direto no **
 
 ---
 
-## 1. O que é esta versão
+## 1. Sobre este projeto
 
-Esta é a **versão web completa** do projeto "Controle de Cobrança de Consórcio". Todas as regras de negócio são idênticas à versão original em Delphi VCL, mas reimplementada para rodar em qualquer navegador sem instalação de ambiente Delphi.
+Esta versão web é um **protótipo funcional** reimplementado do projeto original em Delphi VCL. A versão Delphi não foi compilada (não há RAD Studio/Windows disponível neste ambiente de desenvolvimento), portanto esta versão em Streamlit foi criada para permitir execução e teste direto no navegador.
 
-Funciona em qualquer máquina com Python instalado, apenas executando um único comando.
+Todas as regras de negócio são idênticas à versão original em Delphi.
 
 ---
 
-## 2. Regras de negócio (mesmas do Delphi)
+## 2. Regras de negócio
 
 | Critério | Definição |
 |----------|-----------|
@@ -125,8 +125,8 @@ cd controle-consorcio-web
 # 2. Instale as dependências
 pip install -r requirements.txt
 
-# 3. Execute o app
-streamlit run web/app.py
+# 3. Execute o app (o arquivo está na raiz da pasta web/)
+streamlit run app.py
 ```
 
 Após iniciar, acesse no navegador:
@@ -147,6 +147,7 @@ O banco `consorcio.db` é criado automaticamente na primeira execução com a se
 | Banco de dados | SQLite (arquivo local `consorcio.db`) |
 | Manipulação de dados | pandas |
 | Exportação | CSV (UTF-8 com BOM, separador `;`) |
+| Scripts SQL | `sql/schema.sql`, `sql/dados_ficticios.sql`, `sql/dados_demo.sql` |
 
 ---
 
@@ -157,26 +158,43 @@ controle-consorcio-web/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-└── web/
-    └── app.py          # Aplicação Streamlit completa
+├── app.py                 # Aplicação Streamlit completa
+└── sql/                   # Scripts de banco de dados
+    ├── schema.sql
+    ├── dados_ficticios.sql
+    └── dados_demo.sql
 ```
 
 O banco `consorcio.db` e a pasta `backups/` são gerados automaticamente e **não** ficam no repositório (estão no `.gitignore`).
 
 ---
 
-## 8. Diferença para a versão Delphi VCL
+## 8. Para o recrutador (Streamlit Community Cloud)
 
-| Item | Delphi VCL (original) | Web Streamlit (esta) |
-|------|----------------------|----------------------|
-| Plataforma | Windows desktop | Navegador (qualquer SO) |
-| Compilação | RAD Studio Delphi | Python (sem compilação) |
-| Banco | SQLite ao lado do .exe | SQLite ao lado do app.py |
-| Regras de negócio | Idênticas | Idênticas |
-| Critério de aceite | Verificado | Verificado |
+Este projeto está pronto para ser publicado no **Streamlit Community Cloud** gratuitamente:
+
+1. Faça fork ou clone este repositório no seu GitHub
+2. Acesse [share.streamlit.io](https://share.streamlit.io)
+3. Conecte sua conta do GitHub
+4. Selecione este repositório e o arquivo `app.py`
+5. Clique em "Deploy"
+
+O recrutador poderá testar pelo link público, com dados fictícios já carregados.
 
 ---
 
-## 9. Licença / uso
+## 9. Diferença para a versão Delphi VCL
+
+| Item | Delphi VCL (protótipo original) | Web Streamlit (esta versão) |
+|------|--------------------------------|------------------------------|
+| Plataforma | Windows desktop (não compilado) | Navegador (qualquer SO) |
+| Compilação | Não compilado (projeto de portfólio) | Python (sem compilação) |
+| Banco | SQLite ao lado do .exe | SQLite ao lado do app.py |
+| Regras de negócio | Definidas | Idênticas |
+| Critério de aceite | Definido | Verificado |
+
+---
+
+## 10. Licença / uso
 
 Projeto de portfólio. Livre para estudo e referência. Se utilizar em produção, revise os prazos da tabela `config` com o contrato e a orientação jurídica da empresa.

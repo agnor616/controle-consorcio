@@ -33,7 +33,7 @@ st.set_page_config(
 # ---------------------------------------------------------------------------
 # Caminhos e banco
 # ---------------------------------------------------------------------------
-ROOT = Path(__file__).resolve().parent.parent.parent
+ROOT = Path(__file__).resolve().parent
 SQL_DIR = ROOT / "sql"
 WEB_DIR = Path(__file__).resolve().parent
 DB_PATH = WEB_DIR / "consorcio.db"
