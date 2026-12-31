@@ -106,9 +106,17 @@ def fmt_moeda(centavos: int) -> str:
 
 
 def fmt_br(iso: str | None) -> str:
-    if not iso:
+    if iso is None:
         return "—"
-    y, m, d = iso.split("-")
+    # pandas pode trazer NaN (float) para valores NULL do SQLite
+    if isinstance(iso, float):
+        return "—"
+    if not isinstance(iso, str) or not iso.strip():
+        return "—"
+    partes = iso.split("-")
+    if len(partes) != 3:
+        return iso
+    y, m, d = partes
     return f"{d}/{m}/{y}"
 
 
